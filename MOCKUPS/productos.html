@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productos - Tienda de Don Pedro</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <div class="app-shell">
+        <header class="topbar">
+            <div class="brand">
+                <div class="brand-mark">DP</div>
+                <div>
+                    <h1>Tienda de Don Pedro</h1>
+                    <p>Catálogo de productos</p>
+                </div>
+            </div>
+            <span class="user-chip">Productos</span>
+        </header>
+
+        <nav class="nav">
+            <a href="index.html">Inicio</a>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="registrar-venta.html">Ventas</a>
+            <a href="inventario.html">Inventario</a>
+            <a class="active" href="productos.html">Productos</a>
+            <a href="reportes.html">Reportes</a>
+            <a href="cierre-diario.html">Cierre</a>
+        </nav>
+
+        <main class="panel">
+            <section class="page-title">
+                <div>
+                    <h2>Gestión de Productos</h2>
+                    <p>Permite administrar la información de los productos.</p>
+                </div>
+                <button class="btn" type="button">Nuevo Producto</button>
+            </section>
+
+            <section class="table-card">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Código</th>
+                            <th>Nombre</th>
+                            <th>Precio</th>
+                            <th>Estado</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>P-001</td>
+                            <td>Frijol Negro</td>
+                            <td>Q 7.50</td>
+                            <td><span class="badge">Activo</span></td>
+                        </tr>
+                        <tr>
+                            <td>P-003</td>
+                            <td>Cafe Molido</td>
+                            <td>Q 32.00</td>
+                            <td><span class="badge">Activo</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <div class="actions">
+                <button class="btn secondary" type="button">Editar</button>
+                <button class="btn danger" type="button">Eliminar</button>
+                <button class="btn warning" type="button">Actualizar Precio</button>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inventario - Tienda de Don Pedro</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <div class="app-shell">
+        <header class="topbar">
+            <div class="brand">
+                <div class="brand-mark">DP</div>
+                <div>
+                    <h1>Tienda de Don Pedro</h1>
+                    <p>Control de existencias</p>
+                </div>
+            </div>
+            <span class="user-chip">Inventario</span>
+        </header>
+
+        <nav class="nav">
+            <a href="index.html">Inicio</a>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="registrar-venta.html">Ventas</a>
+            <a class="active" href="inventario.html">Inventario</a>
+            <a href="productos.html">Productos</a>
+            <a href="reportes.html">Reportes</a>
+            <a href="cierre-diario.html">Cierre</a>
+        </nav>
+
+        <main class="panel">
+            <section class="page-title">
+                <div>
+                    <h2>Gestión de Inventario</h2>
+                    <p>Permite controlar y actualizar existencias de productos.</p>
+                </div>
+            </section>
+
+            <section class="form-card">
+                <div class="field">
+                    <label for="buscar">Buscar Producto</label>
+                    <input id="buscar" type="text" placeholder="Código o nombre del producto">
+                </div>
+
+                <div class="table-card">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Código</th>
+                                <th>Producto</th>
+                                <th>Existencias</th>
+                                <th>Stock Minimo</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>P-001</td>
+                                <td>Frijol Negro</td>
+                                <td>32</td>
+                                <td>12</td>
+                            </tr>
+                            <tr>
+                                <td>P-002</td>
+                                <td>Azucar Libra</td>
+                                <td>7</td>
+                                <td>10</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="actions">
+                    <button class="btn" type="button">Agregar Stock</button>
+                    <button class="btn warning" type="button">Ajustar Inventario</button>
+                </div>
+            </section>
+        </main>
+    </div>
+</body>
+</html>

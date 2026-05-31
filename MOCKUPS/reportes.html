@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reportes - Tienda de Don Pedro</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <div class="app-shell">
+        <header class="topbar">
+            <div class="brand">
+                <div class="brand-mark">DP</div>
+                <div>
+                    <h1>Tienda de Don Pedro</h1>
+                    <p>Ventas, inventario y productos más vendidos</p>
+                </div>
+            </div>
+            <span class="user-chip">Reportes</span>
+        </header>
+
+        <nav class="nav">
+            <a href="index.html">Inicio</a>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="registrar-venta.html">Ventas</a>
+            <a href="inventario.html">Inventario</a>
+            <a href="productos.html">Productos</a>
+            <a class="active" href="reportes.html">Reportes</a>
+            <a href="cierre-diario.html">Cierre</a>
+        </nav>
+
+        <main class="panel">
+            <section class="page-title">
+                <div>
+                    <h2>Reportes</h2>
+                    <p>Permite generar reportes de ventas, inventario y productos más vendidos.</p>
+                </div>
+            </section>
+
+            <section class="form-card">
+                <div class="form-row">
+                    <div class="field">
+                        <label for="inicio">Fecha Inicio</label>
+                        <input id="inicio" type="date">
+                    </div>
+                    <div class="field">
+                        <label for="fin">Fecha Fin</label>
+                        <input id="fin" type="date">
+                    </div>
+                </div>
+                <div class="actions">
+                    <button class="btn" type="button">Generar</button>
+                </div>
+            </section>
+
+            <section class="summary-card mt-16">
+                <h3>Resultados del Reporte</h3>
+                <p>Ventas generadas: 125</p>
+                <p>Ingresos acumulados: Q 18,420.00</p>
+                <p>Producto más vendido: Arroz Libra</p>
+            </section>
+
+            <div class="actions">
+                <button class="btn secondary" type="button">Exportar PDF</button>
+                <button class="btn warning" type="button">Exportar Excel</button>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

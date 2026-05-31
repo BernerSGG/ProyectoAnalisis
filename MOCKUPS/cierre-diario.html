@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cierre Diario - Tienda de Don Pedro</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <div class="app-shell">
+        <header class="topbar">
+            <div class="brand">
+                <div class="brand-mark">DP</div>
+                <div>
+                    <h1>Tienda de Don Pedro</h1>
+                    <p>Consolidado diario de operaciones</p>
+                </div>
+            </div>
+            <span class="user-chip">Cierre diario</span>
+        </header>
+
+        <nav class="nav">
+            <a href="index.html">Inicio</a>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="registrar-venta.html">Ventas</a>
+            <a href="inventario.html">Inventario</a>
+            <a href="productos.html">Productos</a>
+            <a href="reportes.html">Reportes</a>
+            <a class="active" href="cierre-diario.html">Cierre</a>
+        </nav>
+
+        <main class="panel">
+            <section class="page-title">
+                <div>
+                    <h2>Cierre Diario</h2>
+                    <p>Permite consolidar todas las operaciones realizadas durante el día.</p>
+                </div>
+                <span class="badge">15/06/2026</span>
+            </section>
+
+            <section class="grid two">
+                <article class="summary-card">
+                    <h3>Ventas Realizadas</h3>
+                    <p>25 operaciones registradas</p>
+                </article>
+                <article class="summary-card">
+                    <h3>Total Ingresos</h3>
+                    <p>Q 3,500.00</p>
+                </article>
+            </section>
+
+            <div class="actions">
+                <button class="btn" type="button">Generar Cierre</button>
+                <button class="btn secondary" type="button">Imprimir</button>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

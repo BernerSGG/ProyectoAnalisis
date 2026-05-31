@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registrar Venta - Tienda de Don Pedro</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <div class="app-shell">
+        <header class="topbar">
+            <div class="brand">
+                <div class="brand-mark">DP</div>
+                <div>
+                    <h1>Tienda de Don Pedro</h1>
+                    <p>Sistema de ventas e inventario</p>
+                </div>
+            </div>
+            <span class="user-chip">Nueva venta</span>
+        </header>
+
+        <nav class="nav">
+            <a href="index.html">Inicio</a>
+            <a href="dashboard.html">Dashboard</a>
+            <a class="active" href="registrar-venta.html">Ventas</a>
+            <a href="inventario.html">Inventario</a>
+            <a href="productos.html">Productos</a>
+            <a href="reportes.html">Reportes</a>
+            <a href="cierre-diario.html">Cierre</a>
+        </nav>
+
+        <main class="panel">
+            <section class="page-title">
+                <div>
+                    <h2>Registrar Venta</h2>
+                    <p>Permite registrar ventas y calcular automáticamente el total.</p>
+                </div>
+            </section>
+
+            <section class="form-card">
+                <div class="form-row">
+                    <div class="field">
+                        <label for="cliente">Cliente</label>
+                        <input id="cliente" type="text" placeholder="Nombre del cliente">
+                    </div>
+                    <div class="field">
+                    <label for="producto">Buscar Producto</label>
+                    <input id="producto" type="text" placeholder="Código o nombre">
+                    </div>
+                </div>
+
+                <div class="table-card">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Producto</th>
+                                <th>Cantidad</th>
+                                <th>Precio</th>
+                                <th>Subtotal</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Arroz Libra</td>
+                                <td>2</td>
+                                <td>Q 6.50</td>
+                                <td>Q 13.00</td>
+                            </tr>
+                            <tr>
+                                <td>Aceite 900 ml</td>
+                                <td>1</td>
+                                <td>Q 18.00</td>
+                                <td>Q 18.00</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="total-box">
+                    <span>Total</span>
+                    <strong>Q 31.00</strong>
+                </div>
+
+                <div class="actions">
+                    <button class="btn" type="button">Confirmar Venta</button>
+                    <button class="btn secondary" type="button">Cancelar</button>
+                </div>
+            </section>
+        </main>
+    </div>
+</body>
+</html>
